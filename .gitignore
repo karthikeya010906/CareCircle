@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+.env/
+coverage/
+.nyc_output/
+*.log
+.vscode/
